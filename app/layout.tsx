@@ -15,8 +15,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'MAISON | 프리미엄 패션 브랜드',
-  description: '시간을 초월한 우아함, MAISON에서 당신만의 스타일을 발견하세요.',
+  title: '내 메모 | 간편한 메모 앱',
+  description: '생각을 빠르게 기록하고 정리하세요. 밝고 직관적인 메모 앱입니다.',
   generator: 'v0.app',
   icons: {
     icon: [
